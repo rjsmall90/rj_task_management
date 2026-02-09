@@ -73,8 +73,8 @@ This project is intentionally structured to resemble a real production app rathe
 ### Installation
 
 ```bash
-git clone https://github.com/your-username/freelance-task-manager.git
-cd freelance-task-manager
+git clone git@github.com:rjsmall90/rj_task_management.git
+cd rj_task_management
 npm install
 Environment Variables
 Create a .env file in the root directory:
